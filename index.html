@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MultiProfile Deck — All Your Accounts. One Clean Dashboard.</title>
+<meta name="description" content="Too many accounts to handle? MultiProfile Deck keeps every Chrome profile organized, logged in, and one click away.">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:#070a16;color:#eef1fa;overflow-x:hidden}
+.glow{position:fixed;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none;animation:float 9s ease-in-out infinite}
+.g1{width:480px;height:480px;background:#4f46e5;top:-160px;left:-120px}.g2{width:420px;height:420px;background:#7c3aed;bottom:-140px;right:-100px;animation-delay:2s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(36px)}}
+.wrap{max-width:1080px;margin:auto;padding:28px 20px 70px;position:relative}
+nav{display:flex;justify-content:space-between;align-items:center;padding:8px 0 34px}
+.logo{font-weight:800;font-size:21px}.logo span{color:#818cf8}
+.badge{background:#10b981;color:#04352a;font-weight:800;padding:9px 16px;border-radius:999px;font-size:14px}
+.hero{text-align:center;padding:26px 0 8px;animation:up .8s ease both}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.08;letter-spacing:-.02em}
+h1 .grad{background:linear-gradient(90deg,#818cf8,#c084fc,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#aab3cc;font-size:clamp(16px,2.4vw,20px);max-width:720px;margin:20px auto;line-height:1.6}
+.cta{display:inline-block;background:linear-gradient(90deg,#6366f1,#8b5cf6);color:#fff;font-weight:800;padding:16px 34px;border-radius:14px;text-decoration:none;font-size:18px;box-shadow:0 14px 40px #6366f155;transition:.25s}
+.cta:hover{transform:translateY(-3px) scale(1.02)}
+.price-note{color:#8b94b3;margin-top:14px;font-size:15px}.price-note b{color:#34d399}
+.panel{background:#0e1226cc;border:1px solid #2a3157;border-radius:22px;padding:22px;margin:44px 0;backdrop-filter:blur(8px);animation:up 1s .15s ease both}
+.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:10px}
+.pill{background:#1c2242;color:#aab3cc;padding:6px 13px;border-radius:999px;font-size:13px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{background:#151a33;border:1px solid #2a3157;border-radius:15px;padding:14px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:#6366f1}
+.card .n{font-weight:800}.card .u{color:#8b94b3;font-size:12px;margin:3px 0 10px}
+.saved{display:inline-block;background:#063c2c;color:#6ee7b7;font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px}
+.open{margin-top:11px;background:#6366f1;color:#fff;text-align:center;font-weight:700;padding:8px;border-radius:9px;font-size:13px}
+h2{font-size:clamp(26px,4vw,38px);text-align:center;margin:58px 0 10px}
+.lead{text-align:center;color:#aab3cc;max-width:680px;margin:0 auto 30px;line-height:1.65}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.feat{background:#0e1226;border:1px solid #2a3157;border-radius:18px;padding:24px;transition:.25s}
+.feat:hover{transform:translateY(-5px);border-color:#8b5cf6}
+.feat .ic{font-size:30px}.feat h3{margin:12px 0 8px;font-size:18px}.feat p{color:#aab3cc;line-height:1.6;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;text-align:center}
+.step{background:#0e1226;border:1px solid #2a3157;border-radius:18px;padding:26px 20px}
+.step .num{width:46px;height:46px;margin:auto;background:linear-gradient(135deg,#6366f1,#8b5cf6);border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:20px}
+.step h3{margin:14px 0 8px}.step p{color:#aab3cc;line-height:1.6;font-size:15px}
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;align-items:stretch}
+.plan{background:#0e1226;border:1px solid #2a3157;border-radius:20px;padding:30px;text-align:center}
+.plan.hot{border:2px solid #10b981;transform:scale(1.03);box-shadow:0 20px 60px #10b98133}
+.plan .amt{font-size:42px;font-weight:900;margin:12px 0 4px}.plan ul{list-style:none;color:#aab3cc;line-height:2;text-align:left;margin:18px 0}
+.faq details{background:#0e1226;border:1px solid #2a3157;border-radius:14px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:800;cursor:pointer}.faq p{color:#aab3cc;line-height:1.65;margin-top:10px}
+footer{text-align:center;color:#6b7494;margin-top:60px;font-size:14px;line-height:1.7}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.on{opacity:1;transform:none}
+</style></head><body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<div class="wrap">
+<nav><div class="logo">MultiProfile <span>Deck</span></div><div class="badge">LIFETIME Rs 2,999</div></nav>
+<section class="hero">
+<h1>Too many accounts?<br><span class="grad">One clean dashboard.</span></h1>
+<p class="sub">Logging in again and again, profiles scattered everywhere, accounts getting mixed up — MultiProfile Deck fixes all of it. Every account stays organized, logged in, and one click away.</p>
+<a class="cta" href="#pricing">Get Lifetime Access</a>
+<p class="price-note">Launch offer <b>Rs 2,999</b> for the first 20 buyers · Regular Rs 4,999 · One payment, yours forever</p>
+</section>
+<section class="panel">
+<div class="panel-head"><b>📂 Cartoon Channel</b><span class="pill">50 accounts ready</span><span class="pill">Session Saved ✓</span></div>
+<div class="grid" id="grid"></div>
+<p style="text-align:center;color:#8b94b3;margin-top:16px">+ many more inside · up to 300 accounts total</p>
+</section>
+<h2 class="reveal">The problem we solve</h2>
+<p class="lead reveal">When you handle many accounts every day, normal Chrome becomes a mess. You log out, log in, forget which profile is which, and waste hours. MultiProfile Deck gives every account its own separate Chrome profile — organized by channel, always ready.</p>
+<h2 class="reveal">Everything you need</h2>
+<div class="feats">
+<div class="feat reveal"><div class="ic">📂</div><h3>Channels</h3><p>Group accounts by channel, client, or work. Colors and tags keep everything clear.</p></div>
+<div class="feat reveal"><div class="ic">⚡</div><h3>Bulk Add 200</h3><p>Add up to 200 accounts in one go. No more adding one by one.</p></div>
+<div class="feat reveal"><div class="ic">🔐</div><h3>Session Saved</h3><p>Log in once. Next time, one click opens the same account, still logged in.</p></div>
+<div class="feat reveal"><div class="ic">🌐</div><h3>Per-Account Proxy</h3><p>Give each account its own proxy IP, language, and timezone. WebRTC leak guard included.</p></div>
+<div class="feat reveal"><div class="ic">🔍</div><h3>Search & Favorites</h3><p>Find any account in seconds. Star your important ones.</p></div>
+<div class="feat reveal"><div class="ic">🌙</div><h3>Dark / Light</h3><p>A clean, professional panel that is easy on the eyes, day or night.</p></div>
+<div class="feat reveal"><div class="ic">🖥️</div><h3>PC + RDP</h3><p>Works on your Windows PC and on RDP. Light, fast, no heavy software.</p></div>
+<div class="feat reveal"><div class="ic">🔄</div><h3>Free Updates</h3><p>Check for updates inside the tool. Your accounts and activation stay safe.</p></div>
+</div>
+<h2 class="reveal">How it works</h2>
+<div class="steps">
+<div class="step reveal"><div class="num">1</div><h3>Create your channel</h3><p>Make a channel for your work, like "Cartoon Channel" or "Client Accounts".</p></div>
+<div class="step reveal"><div class="num">2</div><h3>Add accounts</h3><p>Add one by one, or bulk add up to 200 at once.</p></div>
+<div class="step reveal"><div class="num">3</div><h3>Log in once</h3><p>Open Chrome from the panel and log in. The session is saved.</p></div>
+<div class="step reveal"><div class="num">4</div><h3>One click, every day</h3><p>From now on, every account opens in one click. No re-login.</p></div>
+</div>
+<h2 class="reveal" id="pricing">Simple pricing</h2>
+<p class="lead reveal">No monthly fees. Pay once, use it forever on your device.</p>
+<div class="pricing">
+<div class="plan reveal"><h3>30 Days</h3><div class="amt">Rs 499</div><p style="color:#8b94b3">on request</p>
+<ul><li>✓ All features</li><li>✓ One device</li><li>✓ Free updates</li></ul></div>
+<div class="plan hot reveal"><div class="badge" style="display:inline-block">LAUNCH OFFER · FIRST 20</div><h3 style="margin-top:14px">Lifetime</h3><div class="amt">Rs 2,999</div><p style="color:#8b94b3">Regular Rs 4,999</p>
+<ul><li>✓ All features, forever</li><li>✓ One device</li><li>✓ Free updates</li><li>✓ 2 free device transfers / year</li></ul>
+<a class="cta" href="#faq">Inbox to Order</a></div>
+<div class="plan reveal"><h3>Bundle</h3><div class="amt">Rs 3,499</div><p style="color:#8b94b3">Muse 31B + Lifetime Deck</p>
+<ul><li>✓ Muse 31B account</li><li>✓ Lifetime Deck</li><li>✓ Save Rs 200</li></ul></div>
+</div>
+<h2 class="reveal" id="faq">Questions, answered simply</h2>
+<div class="faq">
+<details><summary>Is my login safe?</summary><p>Yes. Every account has its own separate Chrome profile on your own PC. Nothing is uploaded anywhere.</p></details>
+<details><summary>Can I use it on two devices?</summary><p>One key works on one device. You get 2 free transfers per year if you change PC or RDP.</p></details>
+<details><summary>Do I need a proxy?</summary><p>No. Without a proxy, all accounts use your normal internet IP. If you want a separate IP per account, add your own proxy to that account.</p></details>
+<details><summary>Is there a free trial?</summary><p>No trial — but you can ask for a live demo on screen share before buying.</p></details>
+<details><summary>How do I order?</summary><p>Inbox us. Pay, receive the tool, send your Device ID, and get your activation key. Done in minutes.</p></details>
+</div>
+<footer>MultiProfile Deck · One payment. Yours forever.<br>An independent tool. Not affiliated with Muse, Google, or YouTube.</footer>
+</div>
+<script>
+const g=document.getElementById('grid');
+for(let i=1;i<=12;i++){g.innerHTML+=`<div class="card"><div class="n">Muse ${i}</div><div class="u">muse.ai</div><span class="saved">Session Saved</span><div class="open">Open Chrome</div></div>`}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
